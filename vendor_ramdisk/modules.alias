@@ -259,8 +259,6 @@ alias of:N*T*Cqcom,rimps qcom_rimps
 alias of:N*T*Cqcom,rimpsC* qcom_rimps
 alias of:N*T*Cqcom,minidump minidump
 alias of:N*T*Cqcom,minidumpC* minidump
-alias of:N*T*Cqcom,mem-offline mem_offline
-alias of:N*T*Cqcom,mem-offlineC* mem_offline
 alias of:N*T*Cqcom,llcc-perfmon llcc_perfmon
 alias of:N*T*Cqcom,llcc-perfmonC* llcc_perfmon
 alias of:N*T*Cqcom,msm-ssc-sensors sensors_ssc
